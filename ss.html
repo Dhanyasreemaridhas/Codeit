@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Nestleap</title>
+
+<style>
+*{
+  margin:0;
+  padding:0;
+box-sizing:border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+body{
+  background:#eee;
+}
+
+
+header{
+  background:linear-gradient(120deg,#050b2e,#243bdb);
+  color:white;
+padding:20px 60px;
+}
+.nav{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;}
+.logo{
+  font-size:22px;
+  font-weight:bold;
+}
+.menu a{
+  color:#cfd6ff;
+  text-decoration:none;
+  margin:0 12px;
+}
+.menu a.active{
+  color:white;
+}
+.menu button{
+  background:#4f6cff;
+  border:none;
+  padding:8px 16px;
+  border-radius:20px;
+  color:white;
+  cursor:pointer;
+}
+.section{
+  background:linear-gradient(120deg,#050b2e,#243bdb);
+  margin:40px auto;
+  width:90%;
+  border-radius:20px;
+  padding:50px;
+  color:white;
+}
+
+
+.hero{display:flex;
+  justify-content:space-between;
+  align-items:center;
+}
+.hero h1{
+  font-size:42px;
+  line-height:1.2;
+}
+.hero p{
+  margin:20px 0;
+  color:#d7dcff;
+}
+.search-box{
+  display:flex;
+  background:#111;
+  border-radius:30px;
+  padding:6px;
+  width:380px;
+}
+.search-box input{
+  flex:1;
+  border:none;
+  background:none;
+  color:white;
+  padding-left:15px;
+  outline:none;
+}
+.search-box button{
+  background:#4f6cff;
+  border:none;
+  padding:10px 25px;
+  border-radius:25px;
+  color:white;
+}
+.hero img{
+  width:320px;
+  border-radius:30px;
+}
+
+
+.filters{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+}
+.filters img{
+  width:300px;
+  border-radius:30px;
+}
+.dropdowns div{
+  background:rgba(255,255,255,0.15);
+  padding:14px 20px;
+  border-radius:25px;
+  margin-bottom:15px;
+  width:320px;
+}
+
+
+.value{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+}
+.value img{
+  width:300px;
+  border-radius:30px;
+}
+.value small{
+  color:#ff9f43;
+  letter-spacing:2px;
+}
+.value p{
+  margin:15px 0;
+  color:#d7dcff;
+}
+
+
+.slider{
+  display:flex;
+  overflow-x:auto;
+  scroll-behavior:smooth;
+}
+.card{
+  background:#f2f2f2;
+  color:black;
+  width:260px;
+  margin-right:20px;
+  border-radius:25px;
+  padding:10px;
+  flex-shrink:0;
+}
+.card img{
+  width:100%;
+  border-radius:20px;
+}
+.price{
+  color:#ff8c00;
+  font-weight:bold;
+}
+.addr{
+  font-size:13px;
+  color:#666;
+}
+.arrows{
+  text-align:center;
+  margin-top:15px;
+}
+.arrows button{
+  font-size:28px;
+  background:none;
+  border:none;
+  color:#4f6cff;
+  cursor:pointer;
+}
+
+
+.single-img{
+  display:flex;
+  justify-content:flex-end;
+}
+.single-img img{
+  width:300px;
+  border-radius:30px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="nav">
+    <div class="logo">Nestleap</div>
+    <div class="menu">
+      <a class="active">Home</a>
+ <a>Residences</a>
+    <a>Value</a>
+      <a>Contact</a>
+      <button>Subscribe</button>
+    </div>
+  </div>
+</header>
+
+
+<section class="section hero">
+  <div>
+    <h1>Discover<br>Most Suitable<br>Property</h1>
+<p>Find a variety of properties that suit you very easily.</p>
+    <div class="search-box">
+      <input placeholder="Search by location...">
+      <button>Search</button>
+    </div>
+  </div><img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c">
+</section>
+
+
+<section class="section filters">
+  <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c"><div class="dropdowns">
+    <div> Tourist place...</div>
+    <div> Beach places...</div>
+    <div> Nearby college...</div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="slider" id="slider">
+    <div class="card">
+<img src="https://images.unsplash.com/photo-1568605114967-8130f3a36994">
+      <p class="price">$62,024</p>
+    <b>Luxury City Garden</b>
+      <p class="addr">Manila</p>
+    </div>
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1570129477492-45c003edd2be">
+<p class="price">$47,043</p>
+      <b>Private Garden</b>
+      <p class="addr">Polanco</p>
+    </div>
+    <div class="card">
+<img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c">
+      <p class="price">$62,024</p>
+      <b>Modern House</b>
+<p class="addr">Metro City</p>
+    </div>
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1598928506311-c55ded91a20c">
+<p class="price">$66,356</p>
+      <b>Garden City Asset</b>
+      <p class="addr">London</p></div>
+  </div>
+
+  <div class="arrows">
+    <button onclick="slide(-1)">‹</button>
+    <button onclick="slide(1)">›</button>
+  </div>
+</section>
+
+
+<section class="section value">
+  <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c">
+  <div>
+    <small>OUR VALUE</small><h2>Value we give to you.</h2>
+    <p>Find a variety of properties that suit you very easily.</p><div class="dropdowns">
+      <div> Best place to search...</div>
+      <div> Search interesting place...</div>
+    </div>
+</div>
+</section>
+
+
+<section class="section single-img">
+  <img src="https://images.unsplash.com/photo-1568605114967-8130f3a36994">
+</section>
+
+<script>
+function slide(dir){
+document.getElementById("slider").scrollLeft += dir*300;
+}
+</script>
+
+</body>
+</html>
